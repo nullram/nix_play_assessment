@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "tsc --target ES2020 --module commonjs --outDir output/task1 task1/kthLargest.ts task1/kthLargest.test.ts && node output/task1/kthLargest.test.js"
+    "test": "npm run test:task1",
+    "test:task1": "tsc --target ES2020 --module commonjs --outDir output/task1 task1/kthLargest.ts task1/kthLargest.test.ts && node output/task1/kthLargest.test.js",
+    "test:task2": "tsc --target ES2020 --module commonjs --outDir output/task2 task2/lruCache.ts task2/lruCache.test.ts && node output/task2/lruCache.test.js",
+    "test:all": "npm run test:task1 && npm run test:task2"
   },
   "author": "",
   "license": "ISC",
